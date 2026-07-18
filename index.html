@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROFILE</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="bg-dark text-white text-center py-5">
+    <div class="container">
+      <h1 class="display-4">MY PROFILE</h1>
+      <p class="lead">
+        Hi! I am <strong>NIDA HIDAYA</strong>, a
+        <em>B.Tech Electronic and Communication Engineering Student</em>.
+      </p>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+    <!-- About Me -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">About Me</h2>
+      <p>
+        I am a dedicated student with a passion for technology and innovation.
+        I strive to stay updated with the latest trends and advancements in the field.
+      </p>
+    </section>
+
+    <!-- Image -->
+    <section class="mb-5 text-center">
+      <h2 class="border-bottom pb-2">My Photo</h2>
+      <img src="img.jpg" alt="A Girl standing." class="rounded img-thumbnail" width="200">
+    </section>
+
+    <!-- Hobbies -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">My Hobbies</h2>
+      <div class="row row-cols-2 row-cols-md-4 g-2">
+        <div class="col"><span class="badge bg-warning w-100 py-2">IoT Based Projects</span></div>
+        <div class="col"><span class="badge bg-warning w-100 py-2">Robotics and Automation</span></div>
+        <div class="col"><span class="badge bg-warning w-100 py-2">Writing Stories</span></div>
+        <div class="col"><span class="badge bg-warning w-100 py-2">Reading Books</span></div>
+        <div class="col"><span class="badge bg-warning w-100 py-2">Listening to Music</span></div>
+        <div class="col"><span class="badge bg-warning w-100 py-2">Travelling</span></div>
+        <div class="col"><span class="badge bg-warning w-100 py-2">Photography</span></div>
+      </div>
+    </section>
+
+    <!-- Daily Routine -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">My Daily Routine</h2>
+      <ol class="list-group list-group-numbered">
+        <li class="list-group-item">Wake Up</li>
+        <li class="list-group-item">Exercise</li>
+        <li class="list-group-item">Attend College</li>
+        <li class="list-group-item">Study</li>
+        <li class="list-group-item">Sleep</li>
+      </ol>
+    </section>
+
+    <!-- Education -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">Education</h2>
+      <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+          <thead class="table-dark">
+            <tr>
+              <th>Year</th>
+              <th>Course</th>
+              <th>Institution</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2028</td>
+              <td>B.Tech Electronic and Communication Engineering</td>
+              <td>LBS Institute Of Technology For Women</td>
+            </tr>
+            <tr>
+              <td>2023</td>
+              <td>+2</td>
+              <td>MI HSS For Girls</td>
+            </tr>
+            <tr>
+              <td>2021</td>
+              <td>High School</td>
+              <td>ISS Higher Secondary School</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Favorite Websites -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">My Favorite Websites</h2>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="https://github.com" target="_blank" class="btn btn-outline-dark">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" class="btn btn-outline-primary">LinkedIn</a>
+        <a href="https://youtube.com" target="_blank" class="btn btn-outline-danger">YouTube</a>
+        <a href="https://instagram.com" target="_blank" class="btn btn-outline-success">Instagram</a>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">Contact Me</h2>
+      <form class="row g-3">
+
+        <div class="col-md-6">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="Enter">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="Enter your email">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" placeholder="Enter password">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Date of Birth</label>
+          <input type="date" class="form-control">
+        </div>
+
+        <div class="col-12">
+          <label class="form-label d-block">Gender</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="genderMale">
+            <label class="form-check-label" for="genderMale">Male</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="genderFemale">
+            <label class="form-check-label" for="genderFemale">Female</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="genderOther">
+            <label class="form-check-label" for="genderOther">Other</label>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label d-block">Favorite Programming Language</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="langVHDL">
+            <label class="form-check-label" for="langVHDL">VHDL</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="langVerilog">
+            <label class="form-check-label" for="langVerilog">VERILOG</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="langCpp">
+            <label class="form-check-label" for="langCpp">C++</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="langC">
+            <label class="form-check-label" for="langC">C</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="langPython">
+            <label class="form-check-label" for="langPython">Python</label>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Language</label>
+          <select class="form-select">
+            <option>MALAYALAM</option>
+            <option>ENGLISH</option>
+            <option>TAMIL</option>
+            <option>HINDI</option>
+          </select>
+        </div>
+
+        <div class="col-12">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="5" placeholder="Write your message here"></textarea>
+        </div>
+
+        <div class="col-12">
+          <button type="submit" class="btn btn-success">Submit</button>
+        </div>
+
+      </form>
+    </section>
+
+    <!-- Favorite Videos -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">My Favorite Video</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/WVIjBFtyVjo?si=u_YLSZv2L-OlMhBx"
+              title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
+              clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/r8iPHiciQd0?si=W-RPkHvGOZQWXsZg"
+              title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
+              clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="mb-5">
+      <h2 class="border-bottom pb-2">My Location</h2>
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7839.85424000537!2d75.9283130606487!3d10.74010039838306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba7bc8535381c61%3A0xfaf83772bc1dedef!2sPuthuponnani%2C%20Kerala%20679586!5e0!3m2!1sen!2sin!4v1783761664043!5m2!1sen!2sin"
+          style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p class="mb-1">Made with Love by <strong>NIDA HIDAYA</strong></p>
+    <p class="mb-0">© 2026 My Personal Profile</p>
+  </footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
